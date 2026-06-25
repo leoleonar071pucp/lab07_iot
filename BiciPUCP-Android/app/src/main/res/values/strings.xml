@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BiciPUCP</string>
+    <string name="hint_email">Correo PUCP (ej: a20201234@pucp.edu.pe)</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_codigo">Código PUCP (8 dígitos)</string>
+    <string name="hint_pin">PIN del candado IoT (4 dígitos)</string>
+    <string name="btn_login">Iniciar Sesión</string>
+    <string name="btn_register">Registrarse</string>
+    <string name="btn_go_register">¿No tienes cuenta? Regístrate</string>
+    <string name="btn_go_login">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="btn_nuevo_desbloqueo">SOLICITAR NUEVO DESBLOQUEO</string>
+    <string name="btn_subir_foto">Subir foto de credencial</string>
+    <string name="menu_carne">Mi Carné IoT</string>
+    <string name="menu_logout">Cerrar sesión</string>
+</resources>

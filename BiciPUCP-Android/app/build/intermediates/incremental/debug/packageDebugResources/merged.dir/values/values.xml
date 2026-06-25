@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#E53935</color>
+    <color name="colorBackground">#0D1B2A</color>
+    <color name="colorCardBackground">#1E2E40</color>
+    <color name="colorGold">#FFD700</color>
+    <color name="colorGreen">#00E676</color>
+    <color name="colorPrimary">#1A237E</color>
+    <color name="colorPrimaryDark">#0D1757</color>
+    <color name="colorPucpBlue">#003087</color>
+    <color name="colorPucpRed">#C8102E</color>
+    <color name="colorRed">#FF5252</color>
+    <color name="colorSurface">#1A2A3A</color>
+    <color name="colorTextSecondary">#B0BEC5</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <string name="app_name">BiciPUCP</string>
+    <string name="btn_go_login">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="btn_go_register">¿No tienes cuenta? Regístrate</string>
+    <string name="btn_login">Iniciar Sesión</string>
+    <string name="btn_nuevo_desbloqueo">SOLICITAR NUEVO DESBLOQUEO</string>
+    <string name="btn_register">Registrarse</string>
+    <string name="btn_subir_foto">Subir foto de credencial</string>
+    <string name="gcm_defaultSenderId" translatable="false">666015402035</string>
+    <string name="google_api_key" translatable="false">AIzaSyDiAC3jynsiV479uaarUCZc7uopOcFetl8</string>
+    <string name="google_app_id" translatable="false">1:666015402035:android:ad67191462597870d2fb46</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDiAC3jynsiV479uaarUCZc7uopOcFetl8</string>
+    <string name="google_storage_bucket" translatable="false">bicipucp-99da0.firebasestorage.app</string>
+    <string name="hint_codigo">Código PUCP (8 dígitos)</string>
+    <string name="hint_email">Correo PUCP (ej: a20201234@pucp.edu.pe)</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_pin">PIN del candado IoT (4 dígitos)</string>
+    <string name="menu_carne">Mi Carné IoT</string>
+    <string name="menu_logout">Cerrar sesión</string>
+    <string name="project_id" translatable="false">bicipucp-99da0</string>
+    <style name="Theme.BiciPUCP" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+    </style>
+    <style name="Theme.BiciPUCP.WithActionBar" parent="Theme.MaterialComponents.DayNight">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+    </style>
+</resources>

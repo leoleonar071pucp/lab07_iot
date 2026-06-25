@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "pe.edu.pucp.bicipucp.app-merged_res-37:/layout_activity_login.xml.flat",
+        "source": "pe.edu.pucp.bicipucp.app-main-39:/layout/activity_login.xml"
+    },
+    {
+        "merged": "pe.edu.pucp.bicipucp.app-merged_res-37:/menu_menu_main.xml.flat",
+        "source": "pe.edu.pucp.bicipucp.app-main-39:/menu/menu_main.xml"
+    },
+    {
+        "merged": "pe.edu.pucp.bicipucp.app-merged_res-37:/layout_activity_carne.xml.flat",
+        "source": "pe.edu.pucp.bicipucp.app-main-39:/layout/activity_carne.xml"
+    },
+    {
+        "merged": "pe.edu.pucp.bicipucp.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "pe.edu.pucp.bicipucp.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "pe.edu.pucp.bicipucp.app-merged_res-37:/drawable_circle_photo_background.xml.flat",
+        "source": "pe.edu.pucp.bicipucp.app-main-39:/drawable/circle_photo_background.xml"
+    },
+    {
+        "merged": "pe.edu.pucp.bicipucp.app-merged_res-37:/layout_activity_register.xml.flat",
+        "source": "pe.edu.pucp.bicipucp.app-main-39:/layout/activity_register.xml"
+    }
+]

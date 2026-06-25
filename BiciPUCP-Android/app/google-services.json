@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "666015402035",
+    "project_id": "bicipucp-99da0",
+    "storage_bucket": "bicipucp-99da0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:666015402035:android:ad67191462597870d2fb46",
+        "android_client_info": {
+          "package_name": "pe.edu.pucp.bicipucp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiAC3jynsiV479uaarUCZc7uopOcFetl8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
